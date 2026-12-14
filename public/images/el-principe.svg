@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a1a3a"/>
+      <stop offset="0.55" stop-color="#1a1224"/>
+      <stop offset="1" stop-color="#0e0a14"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3dfa6"/>
+      <stop offset="1" stop-color="#b8924a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.45">
+      <stop offset="0" stop-color="#c9a9ff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#c9a9ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg)"/>
+  <rect width="600" height="900" fill="url(#glow)"/>
+  <rect x="28" y="28" width="544" height="844" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <rect x="40" y="40" width="520" height="820" fill="none" stroke="url(#gold)" stroke-width="0.8" opacity="0.6"/>
+  <text x="300" y="120" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="8" fill="#d9c08a">NICOLÁS MAQUIAVELO</text>
+  <line x1="200" y1="145" x2="400" y2="145" stroke="url(#gold)" stroke-width="1"/>
+  <g transform="translate(300 380)" fill="url(#gold)">
+    <path d="M-120 60 L-135 -50 L-75 0 L-40 -80 L0 -10 L40 -80 L75 0 L135 -50 L120 60 Z"/>
+    <rect x="-125" y="70" width="250" height="26" rx="4"/>
+    <circle cx="-135" cy="-58" r="12"/>
+    <circle cx="-40" cy="-90" r="12"/>
+    <circle cx="40" cy="-90" r="12"/>
+    <circle cx="135" cy="-58" r="12"/>
+    <circle cx="0" cy="-22" r="10"/>
+    <circle cx="0" cy="83" r="7" fill="#6d5388"/>
+    <circle cx="-70" cy="83" r="6" fill="#6d5388"/>
+    <circle cx="70" cy="83" r="6" fill="#6d5388"/>
+  </g>
+  <text x="300" y="610" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" letter-spacing="10" fill="#d9c08a">EL</text>
+  <text x="300" y="700" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="86" letter-spacing="6" fill="url(#gold)">PRÍNCIPE</text>
+  <line x1="200" y1="740" x2="400" y2="740" stroke="url(#gold)" stroke-width="1"/>
+  <text x="300" y="790" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#bfa877">Florencia · 1532</text>
+</svg>

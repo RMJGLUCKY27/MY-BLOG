@@ -97,6 +97,17 @@
       #file-preview .changes-wrap-mount{margin-top:32px}
       #file-preview footer{padding:24px;color:rgba(255,255,255,.4);font-size:11px}
       @media(min-width:768px){#file-preview .content{padding:80px 48px 0}#file-preview .collection{grid-template-columns:1fr auto;gap:64px;padding:80px 48px}#file-preview .collection-copy{text-align:left}#file-preview .collection-copy h2{font-size:52px}#file-preview .music-section{padding:88px 48px}#file-preview .music-grid{grid-template-columns:minmax(0,.95fr) minmax(320px,1.05fr);gap:48px}#file-preview .music-card-column{margin:0}#file-preview .flag-post{padding:88px 48px}#file-preview .flag-layout{grid-template-columns:minmax(0,1fr) minmax(420px,1.05fr);gap:56px}#file-preview .flag-figure{margin:0}#file-preview .video-section{padding:0}#file-preview .story{padding:96px 48px}#file-preview .story-copy{font-size:17px;line-height:1.9}#file-preview .story-copy p:first-child{font-size:20px}#file-preview .changes-post{padding:88px 48px}}
+      #file-preview .book-post{max-width:1152px;margin:0 auto;padding:72px 24px}
+      #file-preview .book-layout{display:grid;grid-template-columns:1fr;align-items:center;gap:40px}
+      #file-preview .book-cover-mount{display:flex;justify-content:center;min-height:390px}
+      #file-preview .book-cover-fallback{display:block;width:260px;height:390px;border-radius:15px;object-fit:cover;box-shadow:0 24px 70px rgba(0,0,0,.4)}
+      #file-preview .book-copy>p:first-child{margin-bottom:10px;color:rgba(221,204,255,.68);font-size:10px;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
+      #file-preview .book-copy h2{font-size:clamp(36px,6vw,54px);font-weight:500;line-height:1.08;letter-spacing:-.05em}
+      #file-preview .book-meta{margin-top:12px;color:rgba(255,255,255,.5);font-family:Montserrat,Geist,Arial,sans-serif;font-size:14px}
+      #file-preview .book-synopsis{display:grid;gap:16px;margin-top:26px;color:rgba(255,255,255,.7);font-family:Montserrat,Geist,Arial,sans-serif;font-size:15px;line-height:1.8;text-align:justify;text-justify:inter-word;hyphens:auto}
+      #file-preview .book-synopsis strong{color:#ddd0ff;font-weight:600}
+      #file-preview .book-synopsis .highlight{color:#ddd0ff;font-weight:500}
+      @media(min-width:768px){#file-preview .book-post{padding:88px 48px}#file-preview .book-layout{grid-template-columns:auto minmax(0,1fr);gap:64px}#file-preview .book-cover-mount{justify-content:flex-start}}
       @media(prefers-reduced-motion:reduce){#file-preview *,#file-preview *:before,#file-preview *:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
     </style>
     <title>Blog</title>
@@ -144,6 +155,21 @@
           </header>
           <div class="changes-wrap-mount" id="changes-wrap-mount" role="region" aria-label="Texto acompañado por fotografías que se acomodan alrededor"></div>
         </article>
+      </section>
+      <section class="book-post" id="leyendo">
+        <div class="book-layout">
+          <div class="book-cover-mount" id="book-cover-mount"><img class="book-cover-fallback" src="./images/el-principe.svg" alt="Portada ilustrada de El Príncipe de Nicolás Maquiavelo, con una corona dorada sobre fondo morado oscuro" loading="lazy" /></div>
+          <article class="book-copy">
+            <p>Lectura actual</p>
+            <h2>El Príncipe</h2>
+            <p class="book-meta">Nicolás Maquiavelo · escrito en 1513, publicado en 1532</p>
+            <div class="book-synopsis">
+              <p>Ahora mismo estoy leyendo <strong>El Príncipe</strong>, el libro que Maquiavelo escribió en Florencia y le dedicó a Lorenzo de Médici.</p>
+              <p>Es una especie de manual sobre cómo conseguir el <span class="highlight">poder</span>, cómo conservarlo y cómo se pierde. Habla de los distintos tipos de principados, de por qué un gobernante debería tener sus propias tropas, de si es mejor ser amado o temido, y de cómo la <span class="highlight">virtud</span> y la <span class="highlight">fortuna</span> deciden el destino de quien manda.</p>
+              <p>Lo interesante es que no describe cómo deberían ser las cosas, sino cómo son en realidad. Por eso, quinientos años después, sigue siendo incómodo y sigue dando mucho que pensar.</p>
+            </div>
+          </article>
+        </div>
       </section>
       <footer>Blog</footer>
     </div>

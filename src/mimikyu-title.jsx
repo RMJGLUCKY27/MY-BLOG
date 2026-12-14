@@ -2,6 +2,7 @@ import { createRoot } from "react-dom/client";
 import ASCIIText from "./ASCIIText.jsx";
 import GhostCursor from "./GhostCursor.jsx";
 import TechText from "./TechText.jsx";
+import TiltedCard from "./TiltedCard.jsx";
 import StaggeredMenu from "./StaggeredMenu.jsx";
 import HalftoneReveal from "./HalftoneReveal.tsx";
 import RunaroundTextWrap from "./RunaroundTextWrap.jsx";
@@ -16,6 +17,7 @@ const menuItems = [
   { label: "Por si lo olvido", ariaLabel: "Leer Por si algún día lo olvido", link: "#por-si-lo-olvide" },
   { label: "Pensamientos", ariaLabel: "Ver Pensamientos", link: "#video" },
   { label: "Cambios pequeños", ariaLabel: "Leer A veces los cambios son más pequeños de lo que imaginamos", link: "#cambios-pequenos" },
+  { label: "Leyendo", ariaLabel: "Ver el libro que estoy leyendo", link: "#leyendo" },
 ];
 const menuMount = document.getElementById("hero-menu-mount");
 
@@ -157,6 +159,25 @@ if (flagCardMount) {
       inkColor="#f4f1ea"
       paperColor="#120f17"
       revealRadius={160}
+    />
+  );
+}
+
+const bookCoverMount = document.getElementById("book-cover-mount");
+
+if (bookCoverMount) {
+  createRoot(bookCoverMount).render(
+    <TiltedCard
+      imageSrc="./images/el-principe.svg"
+      altText="Portada ilustrada de El Príncipe de Nicolás Maquiavelo, con una corona dorada sobre fondo morado oscuro"
+      captionText="El Príncipe · Nicolás Maquiavelo"
+      containerHeight="390px"
+      containerWidth="260px"
+      imageHeight="390px"
+      imageWidth="260px"
+      rotateAmplitude={10}
+      scaleOnHover={1.04}
+      flipOnClick={false}
     />
   );
 }
